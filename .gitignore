@@ -1,0 +1,33 @@
+# 大模型文件
+*.bin
+*.ckpt
+*.pth
+*.pt
+
+# 日志文件
+*.log
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 其他
+*.txt.bak
+server.sh
